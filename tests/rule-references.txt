@@ -3825,3 +3825,15 @@ https://www.elastic.co/guide/en/security/current/startup-logon-script-added-to-g
 https://www.elastic.co/guide/en/security/current/potential-non-standard-port-ssh-connection.html
 https://linux.die.net/man/1/arecord
 https://web.archive.org/web/20230329153811/https://blog.menasec.net/2019/02/threat-huting-10-impacketsecretdump.html
+https://learn.microsoft.com/en-us/windows/win32/msi/event-logging
+https://www.elastic.co/guide/en/security/current/linux-restricted-shell-breakout-via-linux-binary-s.html
+https://www.sans.org/blog/defending-against-scattered-spider-and-the-com-with-cybercrime-intelligence/
+https://localtonet.com/documents/supported-tunnels
+https://goodworkaround.com/2022/02/15/digging-into-azure-ad-certificate-based-authentication/
+https://learn.microsoft.com/en-us/powershell/module/storage/mount-diskimage?view=windowsserver2022-ps
+https://www.deepwatch.com/labs/customer-advisory-fortios-ssl-vpn-vulnerability-cve-2022-42475-exploited-in-the-wild/
+https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-mfa-userstates
+https://community.openvpn.net/openvpn/wiki/ManagingWindowsTAPDrivers
+https://www.cloudcoffee.ch/microsoft-365/configure-windows-laps-in-microsoft-intune/
+https://learn.microsoft.com/en-us/mem/intune/apps/intune-management-extension
+https://web.archive.org/web/20190710034152/https://github.com/zerosum0x0/CVE-2019-0708
